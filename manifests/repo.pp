@@ -9,7 +9,7 @@ class orchestrator::repo inherits orchestrator {
           type => 'deb',
         }
       }
-      'Fedora', 'CentOS', 'RedHat': {
+      'Fedora', 'OracleLinux', 'CentOS', 'RedHat': {
         packagecloud::repo { 'github/orchestrator':
           type => 'rpm',
         }
